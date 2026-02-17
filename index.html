@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftCart</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      .nav-link.active {
+        color: #3282eb;
+        font-weight: bold;
+      }
+      .mobile-nav-link.active {
+        color: #3282eb;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header class="bg-base-100 shadow-sm">
+      <div class="navbar container lg:px-10 mx-auto">
+        <div class="navbar-start">
+          <a class="text-primary text-2xl font-bold">SwiftCart</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1F text-lg font-semibold">
+            <li>
+              <a id="nav-home" data-nav="home" class="nav-link active hover:text-primary hover:bg-transparent cursor-pointer">Home</a>
+            </li>
+            <li>
+              <a id="nav-products" data-nav="products" class="nav-link hover:text-primary hover:bg-transparent cursor-pointer">Products</a>
+            </li>
+            <li>
+              <a class="hover:text-primary hover:bg-transparent">About</a>
+            </li>
+            <li>
+              <a class="hover:text-primary hover:bg-transparent">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div class="navbar-end">
+          <a class="cursor-pointer">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+        </div>
+        <div class="dropdown dropdown-end">
+          <div
+            tabindex="0"
+            role="button"
+            class="btn btn-ghost hover:bg-transparent border-none hover:shadow-none lg:hidden"
+          >
+            <i class="fa-solid fa-bars text-lg"></i>
+          </div>
+          <ul
+            tabindex="-1"
+            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+          >
+            <li>
+              <a id="mobile-nav-home" data-nav="home" class="mobile-nav-link active hover:text-primary cursor-pointer">Home</a>
+            </li>
+            <li>
+              <a id="mobile-nav-products" data-nav="products" class="mobile-nav-link hover:text-primary cursor-pointer">Products</a>
+            </li>
+            <li>
+              <a class="hover:text-primary">About</a>
+            </li>
+            <li>
+              <a class="hover:text-primary">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- Home Sections -->
+    <div id="home-view">
+    <!-- Banner Section -->
+    <section id="banner-section">
+      <div
+        class="hero min-h-150"
+        style="background-image: url(./Assets/banner-image.png)"
+      >
+        <div class="hero-overlay"></div>
+        <div
+          class="hero-content justify-start text-neutral-content text-left w-full lg:-ml-50"
+        >
+          <div class="max-w-2xl">
+            <h1 class="mb-5 text-3xl lg:text-6xl font-bold">
+              Best Collection For You
+            </h1>
+            <p class="mb-5">
+              Discover the latest trends in fashion, electronics and more. Shop
+              with confidence and style with SwiftCart
+            </p>
+            <button class="btn btn-primary rounded-md">Shop Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Chosen Section -->
+    <section
+      id="choose-section"
+      class="bg-gray-100 mb-10 py-10 space-y-4 text-center"
+    >
+      <div id="title">
+        <h1 class="text-3xl font-bold">Why Choose US</h1>
+        <p class="text-gray-600 text-lg">
+          We provide the best shopping experience with top-notch services.
+        </p>
+      </div>
+      <div
+        id="card-section"
+        class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-4 mt-20 lg:px-32"
+      >
+        <div
+          class="card card-border shadow-xl bg-base-100 mx-auto py-6 w-3/4 relative"
+        >
+          <div
+            class="absolute -top-6 left-6 p-2 text-xl bg-blue-100 border-2 border-white shadow-md rounded-lg"
+          >
+            <i class="fa-regular fa-truck text-primary"></i>
+          </div>
+          <div class="card-body text-start">
+            <h2 class="card-title">Free Delivery</h2>
+            <p class="text-start text-gray-600">
+              Get your orders delivered to your doorstep quickly and
+              efficiently.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="card card-border shadow-xl bg-base-100 mx-auto py-6 w-3/4 relative"
+        >
+          <div
+            class="absolute -top-6 left-6 p-2 text-xl bg-blue-100 border-2 border-white shadow-md rounded-lg"
+          >
+            <i class="fa-regular fa-headphones text-primary"></i>
+          </div>
+          <div class="card-body text-start">
+            <h2 class="card-title">24/7 Support</h2>
+            <p class="text-start text-gray-600">
+              Our support team is available around the clock to assist you.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="card card-border shadow-xl bg-base-100 mx-auto py-6 w-3/4 relative"
+        >
+          <div
+            class="absolute -top-6 left-6 p-2 text-xl bg-blue-100 border-2 border-white shadow-md rounded-lg"
+          >
+            <i class="fa-solid fa-shield-halved text-primary"></i>
+          </div>
+          <div class="card-body text-start">
+            <h2 class="card-title">Secure Payment</h2>
+            <p class="text-start text-gray-600">
+              Experience safe and secure transactions with our encrypted payment
+              systems.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="card card-border shadow-xl bg-base-100 mx-auto py-6 w-3/4 relative"
+        >
+          <div
+            class="absolute -top-6 left-6 p-2 text-xl bg-blue-100 border-2 border-white shadow-md rounded-lg"
+          >
+            <i class="fa-solid fa-arrows-rotate text-primary"></i>
+          </div>
+          <div class="card-body text-start">
+            <h2 class="card-title">Easy Returns</h2>
+            <p class="text-start text-gray-600">
+              Not satisfied? Return your products easily within 30 days.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Trending Product Section -->
+    <section id="trending-section" class="mb-10 space-y-4 px-4 lg:px-40">
+      <h1 class="text-3xl font-bold mb-10">Trending Now</h1>
+      <div
+        id="home-product-container"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      >
+        <!-- Trending product cards will be dynamically added here -->
+      </div>
+    </section>
+    </div>
+
+    <!-- All Products Section -->
+    <div id="products-view" class="hidden">
+    <section class="m-10">
+      <h1 class="text-3xl font-bold my-10 text-center">Our Products</h1>
+      <div id="category-btn" class="flex flex-wrap justify-center gap-6 mb-10">
+        <!-- Product Categories will be show here -->
+      </div>
+      <div
+        id="product-container"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-4 lg:px-40 my-10"
+      >
+        <!-- Product cards will be dynamically added here -->
+      </div>
+    </section>
+    </div>
+
+    <footer
+      class="footer sm:footer-horizontal justify-center gap-12 bg-[#092549] text-white p-4 sm:p-10"
+    >
+      <nav class="w-4/12">
+        <a class="text-[#3282eb] text-2xl font-bold">SwiftCart</a>
+        <p>
+          Your one-stop shop shop for all your fashion and lifestyle need.
+          Quality products, fast delivery, and excellent support.
+        </p>
+      </nav>
+      <nav>
+        <h6 class="footer-title">QUICK LINKS</h6>
+        <a class="link link-hover">Home</a>
+        <a class="link link-hover">Products</a>
+        <a class="link link-hover">About</a>
+        <a class="link link-hover">Contact</a>
+      </nav>
+      <nav>
+        <h6 class="footer-title">SUPPORT</h6>
+        <a class="link link-hover">FAQ</a>
+        <a class="link link-hover">Shipping</a>
+        <a class="link link-hover">Returns</a>
+        <a class="link link-hover">Privacy Policy</a>
+      </nav>
+      <form>
+        <h6 class="footer-title">SUBSCRIBE TO OUR Newsletter</h6>
+        <p class="text-gray-300 mb-4 lg:w-8/12">
+          The latest news, articles, and resources, sent to your inbox weekly.
+        </p>
+        <fieldset class="lg:w-80">
+          <div
+            class="join space-x-4 flex-col gap-4 md:flex-row md:gap-0 w-full"
+          >
+            <input
+              type="text"
+              placeholder="Enter your email"
+              class="input input-bordered join-item rounded-lg text-black text-lg font-semibold"
+            />
+            <button class="btn btn-primary join-item rounded-lg">
+              Subscribe
+            </button>
+          </div>
+        </fieldset>
+      </form>
+    </footer>
+    <footer
+      class="flex flex-col-reverse sm:flex-row sm:justify-around items-start sm:flex-none sm:footer-horizontal bg-[#092549] text-gray-300 sm:items-center border-t border-t-gray-700 p-4"
+    >
+      <aside class="grid-flow-col items-center">
+        <p class="md:-ml-50">© 2025 SwiftCart, Inc. All rights reserved</p>
+      </aside>
+      <nav class="grid-flow-col md:place-self-center md:justify-self-end">
+        <i class="fa-brands fa-facebook-f text-base"></i>
+        <i class="fa-brands fa-twitter text-base"></i>
+        <i class="fa-brands fa-instagram text-base"></i>
+        <i class="fa-brands fa-linkedin-in text-base"></i>
+        <i class="fa-regular fa-envelope text-base"></i>
+      </nav>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./product.js"></script>
+    <script src="./navigation.js"></script>
+  </body>
+</html>
